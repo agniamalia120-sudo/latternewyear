@@ -492,8 +492,7 @@
     if (photoTimer){ clearInterval(photoTimer); photoTimer = null; }
     document.body.classList.add('revealed');
     video.currentTime = 0;
-    video.muted = false;
-    video.volume = 0.35;
+    video.muted = true;
     video.play().catch(function(){ video.muted = true; video.play(); });
     startVoice();
   }
