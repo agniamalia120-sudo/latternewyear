@@ -246,6 +246,9 @@
   #voiceText{font-size:clamp(1rem,min(4.2vw,2.4vh),1.35rem);line-height:1.25;letter-spacing:-0.03em;max-width:none;padding:0;text-wrap:balance;}
   #startScreen{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.75);}
   #startBtn{padding:1rem 3rem;border:0;border-radius:999px;background:#ffd36b;color:#1a1200;font:700 1.3rem 'Space Mono',monospace;cursor:pointer;}
+  /* video tajam: tanpa filter, blur, atau zoom; gelapnya cukup dari .overlay */
+  .bg-layer video, body.revealed .bg-layer video{filter:none;transform:translate(-50%,-50%);transition:none;width:100%;height:100%;object-fit:cover;}
+  .overlay{backdrop-filter:none;-webkit-backdrop-filter:none;}
 </style>
 </head>
 <body>
