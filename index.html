@@ -343,6 +343,13 @@
 
   var video = document.getElementById('bgVideo');
   var photoTimer = null;
+
+  // Potong video latar: sampai detik ke-15, ulang dari awal (ubah angkanya kalau mau)
+  var BATAS_VIDEO = 15;
+  (function cekVideo(){
+    if (video.currentTime >= BATAS_VIDEO){ video.currentTime = 0; video.play().catch(function(){}); }
+    requestAnimationFrame(cekVideo);
+  })();
   var runId = 0; // invalidates stale timeouts/intervals from a previous run
 
   // ---- 4. Spoken love note: captions timed to the real recording's own breath pauses ----
