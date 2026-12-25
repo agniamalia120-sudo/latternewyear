@@ -344,8 +344,8 @@
   var video = document.getElementById('bgVideo');
   var photoTimer = null;
 
-  // Potong video latar: sampai detik ke-15, ulang dari awal (ubah angkanya kalau mau)
-  var BATAS_VIDEO = 15;
+  // Potong video latar: sampai detik ke-13, ulang dari awal (ubah angkanya kalau mau)
+  var BATAS_VIDEO = 13;
   (function cekVideo(){
     if (video.currentTime >= BATAS_VIDEO){ video.currentTime = 0; video.play().catch(function(){}); }
     requestAnimationFrame(cekVideo);
